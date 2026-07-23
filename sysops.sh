@@ -7,7 +7,7 @@ AZUL='\e[34m'
 CYAN='\e[36m'
 FIN='\e[0m'
 echo""
-echo "sysops te ayudara a ser un puto vago si no queires realizar tareas manualemte, con solo ejecutar a sysops.sh el se encargara de hacerlo por t>
+echo "sysops te ayudara con tareas de comandos si no queires realizar tareas manualemte que se toque el teclado con tus manos, con solo ejecutar a sysops.sh el se encargara de hacerlo por t>
 echo""
 sleep 3
 clear
